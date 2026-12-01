@@ -5,6 +5,47 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Sunday 2026/11/22
+
+* 9 hours today, 784.5 hours this track year.
+
+Sunday run ops hampered by air leaks.
+
+#### 8:00AM - 5:00PM (9 hours)
+
+Thought I'd run SF163 today but I downchecked it due to an air leak causing
+excessive air compressor cycling. It's not any of the usual sources so I
+started looking in other places and found bubbles coming out of the brake air
+valves on the operator console. Kristman called in Clark which said that was
+fine ("that's nothing"!?) so he went through the air system and reseated many
+connections. No smoking gun was found but at least the compressor cycle time
+is more reasonable after the exercise.
+
+Since I downchecked SF163 for air leaks I thought I would bring out CN2002 and
+it also chose today to fail the pressure test. I found several bubbling air
+leaks. I doubt they were all new today but they did compound together today.
+
+1. Air leak between box car and bench set was caused by a broken tab on the
+bench car connector. Routine fix.
+2. Air leak in barbed connector of box car air line Schrader valve could be
+mitigated by a zip tie hose clamp, but not eliminated.
+3. Air leak in flexible line between compressor tank and output manifold is
+not something I knew how to fix offhand.
+4. Air leak inside the compressor housing, with hissing noise volume inversely
+proportional to pressure (silent at full pressure, and gets louder as
+pressure drops) is a complete mystery.
+
+![CN2002 box car air line leak](./20261122_cn2002_rear_connector_air_leaks.jpg)
+
+![CN2002 air compressor leak](./20261122_cn2002_ryobi_air_compressor_flex_fitting_leak.jpg)
+
+CN2002 is not pulling public today and I have work to do.
+
+With both locomotives downchecked, I went and helped out Sunday runs in
+various roles other than locomotive engineer.
+
+---
+
 ## Saturday 2026/11/21
 
 * 7.5 hours today, 775.5 hours this track year.
