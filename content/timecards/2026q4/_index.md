@@ -9,15 +9,15 @@ title = '2026 Q4 Timecards'
 
 * 6 hours today, 800.5 hours this track year.
 
-Sunday public run operations.
+Sunday public run operations and CN2002 air repair.
 
 #### 7:45AM - 1:45PM (6 hours)
 
 Started the morning with signals verification lap and I'm glad I had my tools
 with me because KCA false red was back! I was able to pinpoint it to a failed
 bond wire, whose associated rail joint had some partial conductivity explaining
-why this false red would play hide and seek. Thanks to this repair, all signals
-on the public run route was fully functional as of start of operations.
+why this false red likes to play hide and seek. Thanks to this repair, all
+signals on the public run route was fully functional as of start of operations.
 
 Which, sadly, didn't last. A locomotive derailed at the Nelson tunnel exit,
 blocking both main and track 2 until it could be put back on the track. We
@@ -33,8 +33,8 @@ thorn in our sides until we can figure it out.
 
 #### CN2002 air system repair (not club maintenance)
 
-With no immediately actionable signals issues, I decided to pull out CN2002
-after lunch to address rest of the air leak issues found last Sunday. I stayed
+With no immediately actionable signals issues, after lunch I decided to pull
+out CN2002 to address rest of the air leak issues found last Sunday. I stayed
 on the radio just in case, but today's public run was adaquately staffed.
 
 ---
@@ -52,7 +52,8 @@ finding that none of them are present this morning. Bah! Well, the direction
 switch is coming up so we ran January-June direction to find and fix problems.
 Fixes included replacing a nonfunctional rail position sensing switch and
 signal head driver boards with bad solder joints. Others will require more work
-and have to be tackled later, such as failed underground wires off main line.
+and have to be tackled later, such as failed underground wires off thankfully
+not on main line.
 
 #### 1:00PM - 6:00PM (5 hours)
 
@@ -66,11 +67,12 @@ to pick and choose which ones to support.
 Final fix of the day was BB GRed, which returned in the evening after being
 shy earlier in the day. Traced the problem down to electrical contact between
 the red LED and the face plate. The signal head enclosure has +5V relative to
-panel B ground. I don't know where that power is coming from, but it's not
-supposed to dimly illuminate red. A bit of electrical tape fixed it, though I
-could also have adjusted the mounting screw further back so it doesn't touch.
+panel B ground. I don't know where that power is coming from, but I know we
+don't want it to dimly illuminate red. A bit of electrical tape fixed it,
+though I could also have adjusted the mounting screw further back to pull the
+PCB away from the faceplate.
 
-I was feeling good that the night will end on a high note... but when I was
+I was feeling good  the night will end on that high note... but when I was
 putting stuff away I found a non responsive pole switch. Sigh. At least it has
 an adjacent twin that worked so I didn't have to walk far.
 
@@ -89,10 +91,14 @@ Sunday run ops hampered by air leaks.
 Thought I'd run SF163 today but I downchecked it due to an air leak causing
 excessive air compressor cycling. It's not any of the usual sources so I
 started looking in other places and found bubbles coming out of the brake air
-valves on the operator console. Kristman called in Clark which said that was
+valves on the operator console.
+
+![SF163 control panel air leaks](./20261122_sf163_control_panel_air_leaks.jpg)
+
+Kristman called in Clark for reinforcement, who said those leaking valves were
 fine ("that's nothing"!?) so he went through the air system and reseated many
 connections. No smoking gun was found but at least the compressor cycle time
-is more reasonable after the exercise.
+is more reasonable after the reseating exercise.
 
 Since I downchecked SF163 for air leaks I thought I would bring out CN2002 and
 it also chose today to fail the pressure test. I found several bubbling air
@@ -114,8 +120,8 @@ pressure drops) is a complete mystery.
 
 One thing is clear: CN2002 is not pulling public today.
 
-With both locomotives downchecked, I went and helped out Sunday runs in
-various roles other than locomotive engineer.
+With both locomotives offline for air issues, I went and helped out Sunday
+operations in various roles other than locomotive engineer.
 
 ---
 
