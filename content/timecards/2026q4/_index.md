@@ -5,6 +5,40 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Sunday 2026/11/29
+
+* 6 hours today, 800.5 hours this track year.
+
+Sunday public run operations.
+
+#### 7:45AM - 1:45PM (6 hours)
+
+Started the morning with signals verification lap and I'm glad I had my tools
+with me because KCA false red was back! I was able to pinpoint it to a failed
+bond wire, whose associated rail joint had some partial conductivity explaining
+why this false red would play hide and seek. Thanks to this repair, all signals
+on the public run route was fully functional as of start of operations.
+
+Which, sadly, didn't last. A locomotive derailed at the Nelson tunnel exit,
+blocking both main and track 2 until it could be put back on the track. We
+watched multiple trains go back hoping to pick up hints on what might have
+happened. A similar thing happened earlier this month and it's infrequent
+enough we only had competing hypothesis and no good reliable way to test it.
+And since this switch is really old (it was stamped with '96 as year of
+manufacture) any attempts at repair will risk breaking something else as we go
+in. This is an important switch and thus its unreliability will be a persistent
+thorn in our sides until we can figure it out.
+
+![Waiting for next train to go through problematic switch](./20261129_waiting_for_next_train.jpg)
+
+#### CN2002 air system repair (not club maintenance)
+
+With no immediately actionable signals issues, I decided to pull out CN2002
+after lunch to address rest of the air leak issues found last Sunday. I stayed
+on the radio just in case, but today's public run was adaquately staffed.
+
+---
+
 ## Friday 2026/11/27
 
 * 10 hours today, 794.5 hours this track year.
