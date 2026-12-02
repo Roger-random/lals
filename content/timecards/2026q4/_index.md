@@ -21,15 +21,17 @@ signals on the public run route was fully functional as of start of operations.
 
 Which, sadly, didn't last. A locomotive derailed at the Nelson tunnel exit,
 blocking both main and track 2 until it could be put back on the track. We
-watched multiple trains go back hoping to pick up hints on what might have
-happened. A similar thing happened earlier this month and it's infrequent
+watched multiple trains go by, hoping to pick up hints on what might have
+happened.
+
+![Waiting for next train to go through problematic switch](./20261129_waiting_for_next_train.jpg)
+
+A similar thing happened earlier this month and it's infrequent
 enough we only had competing hypothesis and no good reliable way to test it.
 And since this switch is really old (it was stamped with '96 as year of
 manufacture) any attempts at repair will risk breaking something else as we go
 in. This is an important switch and thus its unreliability will be a persistent
 thorn in our sides until we can figure it out.
-
-![Waiting for next train to go through problematic switch](./20261129_waiting_for_next_train.jpg)
 
 #### CN2002 air system repair (not club maintenance)
 
