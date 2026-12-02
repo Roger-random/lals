@@ -5,6 +5,45 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Friday 2026/11/27
+
+* 10 hours today, 794.5 hours this track year.
+
+Signals work day with fixes in both train directions.
+
+#### 7:00AM - 12:00PM (5 hours)
+
+Started by visiting all the problems that cropped up on Sunday public run and
+finding that none of them are present this morning. Bah! Well, the direction
+switch is coming up so we ran January-June direction to find and fix problems.
+Fixes included replacing a nonfunctional rail position sensing switch and
+signal head driver boards with bad solder joints. Others will require more work
+and have to be tackled later, such as failed underground wires off main line.
+
+#### 1:00PM - 6:00PM (5 hours)
+
+After lunch break we returned to panel L to continue upgrade prep work there,
+but first we found and fixed a problem caused by the incomplete work. Piping
+KB3 detect through L was also the first time we successfully used the new opto
+isolator board to do some end-to-end work. We want to do more but we found
+that we are limited by the number of functional wires remaining. We will have
+to pick and choose which ones to support.
+
+Final fix of the day was BB GRed, which returned in the evening after being
+shy earlier in the day. Traced the problem down to electrical contact between
+the red LED and the face plate. The signal head enclosure has +5V relative to
+panel B ground. I don't know where that power is coming from, but it's not
+supposed to dimly illuminate red. A bit of electrical tape fixed it, though I
+could also have adjusted the mounting screw further back so it doesn't touch.
+
+I was feeling good that the night will end on a high note... but when I was
+putting stuff away I found a non responsive pole switch. Sigh. At least it has
+an adjacent twin that worked so I didn't have to walk far.
+
+![Bresee barn pole switch unresponsive](./20261127_bresee_barn_pole_switch_nonresponsive.jpg)
+
+---
+
 ## Sunday 2026/11/22
 
 * 9 hours today, 784.5 hours this track year.
@@ -39,7 +78,7 @@ pressure drops) is a complete mystery.
 
 ![CN2002 air compressor leak](./20261122_cn2002_ryobi_air_compressor_flex_fitting_leak.jpg)
 
-CN2002 is not pulling public today and I have work to do.
+One thing is clear: CN2002 is not pulling public today.
 
 With both locomotives downchecked, I went and helped out Sunday runs in
 various roles other than locomotive engineer.
