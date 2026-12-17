@@ -5,6 +5,40 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Monday 2026/12/7
+
+* 4 hours today, 812 hours this track year.
+
+Signals check and SF163 maintenance before board meeting
+
+#### 2:45PM - 6:45PM (4 hours)
+
+Started the afternoon by a quick survey of signals status. Found a false red
+at signal BH caused by detector fault on BB5. The board is behind a few coils
+of wires and when I pressed my meter probe to read voltage the fault LED went
+out. Pushing a single probe at various pressure can cause the fault to come
+and go. Conclusion: failed solder joint. I don't have a replacement board
+handy so I shoved it hard enough to make the fault LED go dark and left it for
+follow-up later.
+
+Later in the evening, just before the board meeting, I was told of a false red
+at signal BG during public runs on Sunday that cleared up later in the day. I
+think it is likely caused by a detector fault in BB6, because BB5 and BB6 are
+on the same detector board.
+
+During this tour I also saw two other problems: red/green power leakage on GG
+and a failed green output terminal on BFA driver board. Both issues disappeared
+later but I have proof they happened at one point!
+
+![Signal GG green leak](./20261207_gg_green_leak.jpg)
+
+After the sun set around 4:30PM I put Chessie away and pulled out SF163 for its
+monthly checkup. It needed a lot more battery water this month for whatever
+reason, hope that is not a bad sign. Asked Burden for a refill on RO DI water
+as the jug is getting low. Everything else looked fine on SF163.
+
+---
+
 ## Thursday 2026/12/3
 
 * 7.5 hours today, 808 hours this track year.
@@ -62,6 +96,10 @@ button, the switch motor board, or something else. Today's breakthrough was
 when the switch failed to throw, I tapped on the switch motor board and that
 caused the switch to throw. In my book this pretty conclusively points the
 finger at the board.
+
+Took tape measure out to see if Streit trolley might fit in Richardson.
+Found no obvious deal-breakers but not a conclusive yes, either. It's going
+to be a tight fit if it even works.
 
 ---
 
