@@ -5,6 +5,48 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Tuesday 2026/12/15
+
+* 5.5 hours today, 843 hours this track year.
+
+Half day of signals
+
+#### 8:00AM - 1:30PM (5.5 hours)
+
+Struggled mightily to figure out what the heck is going on with GSM1. The
+erratic behavior makes debugging a hair-pulling exercise in frustration.
+Strawn gave me a few boards with question marks, and I found the switch
+motor board in that set doesn't work at all. The motor output terminals are
+never energized. Something for the electrical work bench later.
+
+The best result of the day came from swapping GSM1 and GSM2 switch motor
+control boards. After I did that, GSM1 worked reliable and GSM2 was erratic.
+Even more proof it is the switch motor board, but still no closer to
+understanding why. Still, it gives us a reliable motor for the current
+direction, I guess I need to return and swap them again after January 1st.
+
+I then went out to the new siding to see why we don't have a detector fault
+even though the siding crew cut off all bond wires. Looks like the fresh
+rail joiners are making good enough electrical contact to stay within the
+detection window, but that won't last as things start to rust. We'll have to
+put bond wires in at some point.
+
+![Severed bond wire at fresh rail joint](./20261215_severed_bond_wire_at_fresh_rail_joint.jpg)
+
+Switched to squirrel war and moved a gondola of dirt from Crystal Springs
+over to west end of O'Brien-Moore Bridge. I found only one new hole today and
+it ran under a decayed rail tie so I had to search for rocks that can fit in
+the gap to drop them in the hole before covering it with dirt. Let's see if
+that works out.
+
+During final verification lap I saw LH/LI showing red when there was no
+block detection ahead and there was no red coming the other way. This board
+is known to be bad and we'll have to replace it. Putting the gondola back in
+the pit I also saw the HA/HB failing to show priority and that's a detect
+block fault we'll have to diagnose later.
+
+---
+
 ## Monday 2026/12/14
 
 * 9 hours today, 837.5 hours this track year.
