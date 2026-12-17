@@ -5,6 +5,29 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Sunday 2026/12/13
+
+* 8 hours today, 828.5 hours this track year.
+
+Public run day
+
+#### 8:00AM - 4:00PM (8 hours)
+
+A cold and largely uneventful Sunday run day. Strawn and I started the morning
+with signals verification, including a lap where my new pathfinder locomotive
+lead Chessie around the lap so we can see which yellow signals weren't working
+right. All of the failures were due to problems communicating between panels.
+
+We then pulled out SF163 as nobody else had done so. After staging it in the
+station we were both called to other tasks. UP1989 and SF657 handled the light
+early crowd and later McCabe was called in to run SF163 once traffic picked up.
+
+I took over for McCabe mid-afternoon and finished the afternoon, putting it
+away in the barn. I then brought my pathfinder back out to lock the west gate
+and verified signals were still good on the public route.
+
+---
+
 ## Saturday 2026/12/12
 
 * 8.5 hours today, 820.5 hours this track year.
