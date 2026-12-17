@@ -5,6 +5,50 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Monday 2026/12/14
+
+* 9 hours today, 837.5 hours this track year.
+
+Engine No. 8 boiler removal
+
+#### 8:00AM - 12:00PM (4 hours)
+
+Recruited to be part of the boiler removal crew with a target start time of
+9AM. I arrived at 8AM to beat the traffic and thought I would be helpful by
+bringing No. 8 out of the barn. I managed to derail it right after it rolled
+off the transfer table. Due to the curvature of the track in that area, I had
+to fight the torque exerted by the drive wheels. That was a bear to re-rail!
+But it could have been worse: I could have dropped it off the transfer table.
+
+Things got rolling shortly after 9AM and fastener after fastener came out. It
+was very instructive to see one thing after another come free. I have no desire
+to own a machine like No. 8 but I hope to pick up generalities that are
+applicable to other engines in my future.
+
+We got the cab and most user controls off by the time we were slowing down from
+blood sugar. By the time we were stymied by a stubborn pipe in the sight glass
+assembly, it was time for a lunch break. We'll spray some PB Blaster and let it
+soak while we eat.
+
+#### 12:30PM - 5:30PM (5 hours)
+
+After lunch the sight glass was removed and we proceeded onward with removing
+boiler attachments. Then the boiler jacket was removed, the old contaminated
+insulation blanket tossed. Diesel burner area was very dirty and sooty and I
+got my face very dirty while struggling with heat-cycled bolts in that area.
+Another annoying heat-cycled area is the smokebox, where we came away with two
+broken faceplate bolts. Trying to loosen stuff inside the smokebox proved to
+be extremely difficult due to the tight space. We could barely fit a wrench in
+there, never mind space to turn it or to get good leverage. We ultimately
+resorted to cutting a plumbing piece in half with a reciprocating saw. The
+hope is that, once the boiler was separated from the smoke box, we could better
+access these plumbing pieces for a more graceful removal and replace the cut
+off piece with a new fitting.
+
+![Engine No. 8 Boiler Removed](./20261214_no_8_boiler_removed.jpg)
+
+---
+
 ## Sunday 2026/12/13
 
 * 8 hours today, 828.5 hours this track year.
