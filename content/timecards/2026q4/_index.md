@@ -20,7 +20,7 @@ motor board in that set doesn't work at all. The motor output terminals are
 never energized. Something for the electrical work bench later.
 
 The best result of the day came from swapping GSM1 and GSM2 switch motor
-control boards. After I did that, GSM1 worked reliable and GSM2 was erratic.
+control boards. After I did that, GSM1 worked reliably and GSM2 was erratic.
 Even more proof it is the switch motor board, but still no closer to
 understanding why. Still, it gives us a reliable motor for the current
 direction, I guess I need to return and swap them again after January 1st.
@@ -29,7 +29,7 @@ I then went out to the new siding to see why we don't have a detector fault
 even though the siding crew cut off all bond wires. Looks like the fresh
 rail joiners are making good enough electrical contact to stay within the
 detection window, but that won't last as things start to rust. We'll have to
-put bond wires in at some point.
+install bond wires at some point.
 
 ![Severed bond wire at fresh rail joint](./20261215_severed_bond_wire_at_fresh_rail_joint.jpg)
 
@@ -41,9 +41,9 @@ that works out.
 
 During final verification lap I saw LH/LI showing red when there was no
 block detection ahead and there was no red coming the other way. This board
-is known to be bad and we'll have to replace it. Putting the gondola back in
-the pit I also saw the HA/HB failing to show priority and that's a detect
-block fault we'll have to diagnose later.
+is known to be problematic and we may end up having to replace it. Putting the
+gondola back in the pit I also saw HA/HB failing to show priority and that's a
+detect block fault we'll have to diagnose later.
 
 ---
 
@@ -57,10 +57,11 @@ Engine No. 8 boiler removal
 
 Recruited to be part of the boiler removal crew with a target start time of
 9AM. I arrived at 8AM to beat the traffic and thought I would be helpful by
-bringing No. 8 out of the barn. I managed to derail it right after it rolled
-off the transfer table. Due to the curvature of the track in that area, I had
-to fight the torque exerted by the drive wheels. That was a bear to re-rail!
-But it could have been worse: I could have dropped it off the transfer table.
+bringing No. 8 out of the barn. I managed to derail the trailing truck right
+after it rolled off the transfer table. Due to the curvature of the track in
+that area, I had to fight the torque exerted by the drive wheels. That was a
+bear to re-rail! But it could have been worse: I could have dropped it off the
+transfer table. Glad that didn't happen.
 
 Things got rolling shortly after 9AM and fastener after fastener came out. It
 was very instructive to see one thing after another come free. I have no desire
@@ -68,9 +69,9 @@ to own a machine like No. 8 but I hope to pick up generalities that are
 applicable to other engines in my future.
 
 We got the cab and most user controls off by the time we were slowing down from
-blood sugar. By the time we were stymied by a stubborn pipe in the sight glass
-assembly, it was time for a lunch break. We'll spray some PB Blaster and let it
-soak while we eat.
+low blood sugar. By the time we were stymied by a stubborn pipe in the sight
+glass assembly, it was time for a lunch break. We'll spray some PB Blaster and
+let it soak while we eat.
 
 #### 12:30PM - 5:30PM (5 hours)
 
@@ -85,7 +86,7 @@ there, never mind space to turn it or to get good leverage. We ultimately
 resorted to cutting a plumbing piece in half with a reciprocating saw. The
 hope is that, once the boiler was separated from the smoke box, we could better
 access these plumbing pieces for a more graceful removal and replace the cut
-off piece with a new fitting.
+off piece with a new equivalent.
 
 ![Engine No. 8 Boiler Removed](./20261214_no_8_boiler_removed.jpg)
 
@@ -132,7 +133,7 @@ then moved to panel B and the XO board, which never switches away from siding
 state. I thought the relay was stuck until I disconnected the signal wire and
 the relay clicked over just fine. There was a multi kilo ohm resistance when it
 should be open circuit, allowing enough current to pass to keep the relay coil
-in place. I was ready to blame underground wiring when I remembered there was
+energized. I was ready to blame underground wiring when I remembered there was
 a circuit board under the motor inside the enclosure. The screws holding the
 enclosure had all corroded, which was consistent with the corrosion on the
 circuit board. Ohm meter probing quickly confirmed that was where the unwanted
@@ -141,26 +142,29 @@ electrical path was.
 ![BSM1 motor contamination](./20261212_bsm1_contamination.jpg)
 
 Signal BA started indicating correctly after I bypassed the decaying circuit
-board using wire nuts filled with conductive grease. Success!
+board using wire nuts filled with conductive grease. This is a win, but the
+decay means it's only a matter of time before the motor control portion of
+this board fails as well.
 
 Looping around main I saw the siding crew had put their work train off on the
-steaming bay to keep it out of main line. This is good, but they forgot to
-flip the switch back to main afterwards. Not ideal. But signal XA didn't
-indicate it was still diverging to the bays, and that's bad. After cleaning
-the sensor enclosure and lubricating all moving parts, signal XA indicates
-correctly again.
+steaming bay to keep it out of main line, this is good. But they forgot to
+flip the switch back to main afterwards, which is not ideal. But signal XA
+didn't indicate it was still diverging to the bays, and that's bad! After
+cleaning the sensor enclosure and lubricating all moving parts, signal XA
+indicates correctly again.
 
 #### 2:00PM - 6:30PM (4.5 hours)
 
 After lunch I went to look at ISM2, which handles main/valley for the Jan-June
-direction. It did not throw all the way and I was even more worried when I
-realized it was not because of premature motor stop: the motor was stalled!
-This made all panel I signal lights visibly dimmer and would burn out either
-the motor or the board if left this way. Opening up motor enclosure found a
-horrific ant infestation plus multiple spiders setting up at that buffet line
-and a similar story was repeated in the position sensor enclosure. The spider
-webs were so tough it felt and sounded like ripping fabric as I cleaned it out.
-No wonder things struggled to move.
+direction. It did not throw all the way and I got even more worried when I
+realized it was not because of premature motor limit switch stop. It was worse
+than that, the motor was stalled! This made all panel I signal lights visibly
+dimmer from dropped voltage level. And if left as is, would burn out either
+the motor or the motor control board. None of which is a desirable outcome.
+Opening up motor enclosure found a horrific ant infestation plus multiple
+spiders camped at that buffet line and a similar story was repeated in the
+position sensor enclosure. The spider webs were so tough it felt and sounded
+like ripping fabric as I cleaned it out. No wonder things struggled to move.
 
 ![ISM2 sensor webbed](./20261212_ism2_position_sensing_switch.jpg)
 
@@ -207,13 +211,13 @@ at signal BG during public runs on Sunday that cleared up later in the day. I
 think it is likely caused by a detector fault in BB6, because BB5 and BB6 are
 on the same detector board.
 
-During this tour I also saw two other problems: red/green power leakage on GG
+During my sunset tour I saw two other problems: red/green power leakage on GG
 and a failed green output terminal on BFA driver board. Both issues disappeared
 later but I have proof they happened at one point!
 
 ![Signal GG green leak](./20261207_gg_green_leak.jpg)
 
-After the sun set around 4:30PM I put Chessie away and pulled out SF163 for its
+After the sun had set I put Chessie away and pulled out SF163 for its
 monthly checkup. It needed a lot more battery water this month for whatever
 reason, hope that is not a bad sign. Asked Burden for a refill on RO DI water
 as the jug is getting low. Everything else looked fine on SF163.
@@ -240,14 +244,15 @@ Opened up panel A for a quick look, ACA yellow-in terminal is empty. There
 should be a wire connecting AB yellow-in to ACA yellow-in so they both turn
 yellow when BAA is red. Either that wire was dislodged or it never existed.
 Unfortunately there's a huge mess of wires between me and that terminal and I
-would be liable to dislodge some other wire should I attempt it. I decided not
-to do so today, maybe later.
+foresee a high risk of dislodging some other wire should I attempt it. I
+decided not to do so today, maybe later.
 
 While heading out to west side to plug some squirrel holes, I tested LSM3 pole
 button (mainline/Bagley) and saw the corresponding signal LJ did not respond.
 Opened the position sensing switch enclosure and measured ~4V across micro
-switch terminals regardless of whether it was pressed, neither fully open nor
-fully closed. Replaced the switch and now LJ reacts to LSM3 state.
+switch terminals regardless of whether it was pressed, implying the switch had
+failed in a state that was neither fully open nor fully closed. Replaced the
+switch and now LJ reacts to LSM3 state.
 
 Coming back to east end, a similiar thing happened at ASM1 (mainline/yard at
 Disney crossing) and the position sensing switch enclosure was packed so I had
@@ -256,13 +261,14 @@ so I hope cleaning is all it needed.
 
 Circling around again, found Nelson setting up to work on ESM3 (main/station 2)
 so I joined effort to rework the switch. There are no longer cotter pins that
-might prematurely stop switch motor, and the limit switches have moved back to
-allow the arms to throw all the way.
+might prematurely stop switch motor, and the limit switches have been moved
+back to allow the arms to throw all the way.
 
 ![Nelson working on ESM3](./20261203_nelson_esm3.jpg)
 
-After the ESM3 crew departed, I cleaned out ESM2 (main/station 1) as well and
-applied PB Blaster in anticipation it'll need similar work in the future.
+After the ESM3 crew departed, I cleaned out ESM2 (main/station 1) as well. Then
+I applied PB Blaster liberally in anticipation it'll need similar work in the
+not so distant future.
 
 Then I went up to N&W signal GG and tried to understand why it's been
 turning red late. Traced it down to a bad bond wire. As I was finishing repair
