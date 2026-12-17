@@ -5,6 +5,66 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Thursday 2026/12/3
+
+* 7.5 hours today, 808 hours this track year.
+
+Signals work day with track cleanup and earthmoving detours.
+
+#### 7:30AM - 1:00PM (5.5 hours)
+
+Another round of rain means another round of shoveling dirt that has washed on
+to the track along Crystal Springs. It wasn't too bad this time, though. My
+guess is that the previous rain washed down dirt that has built up for months
+and this rain only washed whatever had built up since that rain. Anyway, some
+squirrels lost their prime real estate again.
+
+While pulling Chessie out for work I noticed AB showed yellow and ACA showed
+green. Walked a bit to see BA shows red/yellow so ACA should be yellow, too!
+Opened up panel A for a quick look, ACA yellow-in terminal is empty. There
+should be a wire connecting AB yellow-in to ACA yellow-in so they both turn
+yellow when BAA is red. Either that wire was dislodged or it never existed.
+Unfortunately there's a huge mess of wires between me and that terminal and I
+would be liable to dislodge some other wire should I attempt it. I decided not
+to do so today, maybe later.
+
+While heading out to west side to plug some squirrel holes, I tested LSM3 pole
+button (mainline/Bagley) and saw the corresponding signal LJ did not respond.
+Opened the position sensing switch enclosure and measured ~4V across micro
+switch terminals regardless of whether it was pressed, neither fully open nor
+fully closed. Replaced the switch and now LJ reacts to LSM3 state.
+
+Coming back to east end, a similiar thing happened at ASM1 (mainline/yard at
+Disney crossing) and the position sensing switch enclosure was packed so I had
+to clean it before I could measure voltage. After cleaning, voltage seemed fine
+so I hope cleaning is all it needed.
+
+Circling around again, found Nelson setting up to work on ESM3 (main/station 2)
+so I joined effort to rework the switch. There are no longer cotter pins that
+might prematurely stop switch motor, and the limit switches have moved back to
+allow the arms to throw all the way.
+
+![Nelson working on ESM3](./20261203_nelson_esm3.jpg)
+
+After the ESM3 crew departed, I cleaned out ESM2 (main/station 1) as well and
+applied PB Blaster in anticipation it'll need similar work in the future.
+
+Then I went up to N&W signal GG and tried to understand why it's been
+turning red late. Traced it down to a bad bond wire. As I was finishing repair
+I saw Ronne and Cammarata arriving to play with Gold Rusher. I want to watch!
+
+#### 4:00PM - 6:00PM (2 hours)
+
+After the Gold Rusher session ended, I went back to signals work with focus
+on GSM1 (Disney tunnel vs. No. 8 barn) which has been erratic. Since it was
+intermittent, it's been hard to decisively say if it's the motor, the pole
+button, the switch motor board, or something else. Today's breakthrough was
+when the switch failed to throw, I tapped on the switch motor board and that
+caused the switch to throw. In my book this pretty conclusively points the
+finger at the board.
+
+---
+
 ## Sunday 2026/11/29
 
 * 6 hours today, 800.5 hours this track year.
