@@ -5,6 +5,78 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Saturday 2026/12/12
+
+* 8.5 hours today, 820.5 hours this track year.
+
+Signals work during monthly club work day.
+
+#### 8:00AM - 12:00PM (4 hours)
+
+Started the morning with a signals survey to build my task list for the day.
+I saw a false red on HG (Davis entrance) but deferred working there to stay
+out of the way of the stump removal crew. I decided to work on BA instead as
+it is stuck on red/yellow regardless of state of BSM1. The first suspect was
+the position sensing micro switch, but after I cleaned out the enclosure I
+could measure its electrical behavior and confirmed it was correct. Attention
+then moved to panel B and the XO board, which never switches away from siding
+state. I thought the relay was stuck until I disconnected the signal wire and
+the relay clicked over just fine. There was a multi kilo ohm resistance when it
+should be open circuit, allowing enough current to pass to keep the relay coil
+in place. I was ready to blame underground wiring when I remembered there was
+a circuit board under the motor inside the enclosure. The screws holding the
+enclosure had all corroded, which was consistent with the corrosion on the
+circuit board. Ohm meter probing quickly confirmed that was where the unwanted
+electrical path was.
+
+![BSM1 motor contamination](./20261212_bsm1_contamination.jpg)
+
+Signal BA started indicating correctly after I bypassed the decaying circuit
+board using wire nuts filled with conductive grease. Success!
+
+Looping around main I saw the siding crew had put their work train off on the
+steaming bay to keep it out of main line. This is good, but they forgot to
+flip the switch back to main afterwards. Not ideal. But signal XA didn't
+indicate it was still diverging to the bays, and that's bad. After cleaning
+the sensor enclosure and lubricating all moving parts, signal XA indicates
+correctly again.
+
+#### 2:00PM - 6:30PM (4.5 hours)
+
+After lunch I went to look at ISM2, which handles main/valley for the Jan-June
+direction. It did not throw all the way and I was even more worried when I
+realized it was not because of premature motor stop: the motor was stalled!
+This made all panel I signal lights visibly dimmer and would burn out either
+the motor or the board if left this way. Opening up motor enclosure found a
+horrific ant infestation plus multiple spiders setting up at that buffet line
+and a similar story was repeated in the position sensor enclosure. The spider
+webs were so tough it felt and sounded like ripping fabric as I cleaned it out.
+No wonder things struggled to move.
+
+![ISM2 sensor webbed](./20261212_ism2_position_sensing_switch.jpg)
+
+After they were cleaned and lubricated, there was a remaining mechanical
+problem that caused the entire gearmotor mechanism to twist as the arm turned.
+But the arm does turn all the way now, in both directions, so I'll leave the
+mechanical issue for another day.
+
+Seeing that the stump removal crew had called it a day, I went back into Davis
+mine to investigate the HG false red I saw in the morning, except it is now
+a false green that doesn't turn red as Chessie entered. This is like GG a few
+days ago and the cause was the same: a broken bond wire corresponding to a rail
+joint that hasn't gone full open circuit. Replacing the bond wire fixed it.
+
+After that I decided I had enough of signals for one day and proceeded to shovel
+some dirt from along Crystal Springs to the west end of O'Brien-Moore Bridge.
+There were three impressively large squirrel tunnels that needed to be filled
+with rocks and dirt.
+
+And finally, in preparation for work scheduled for Monday, I rolled out club
+engine No. 8 and liberally sprayed PB Blaster on all the threaded connections I
+can see leading to the boiler.
+
+---
+
 ## Monday 2026/12/7
 
 * 4 hours today, 812 hours this track year.
