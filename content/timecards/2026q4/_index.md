@@ -5,6 +5,40 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Saturday 2026/12/19
+
+* 2.5 hours today, 851.5 hours this track year.
+
+A bit of signals work after play.
+
+#### 4:00PM - 6:30PM (2.5 hours)
+
+Main focus of the day was putting together my locomotive, repaired with new
+capacitors in the motor controllers. While taking it on a few test laps I
+also kept an eye open for signals issues.
+
+First thing was to revisit KA micro switch as the reversing track might be
+important soon. I opened the enclosure and cleaned it out, then the signal
+indicated correctly. I put the lid back on, and the problem was back. There
+are a few pieces of bent metal in the switch machinery and I think the
+enclosure is physically interfering with the micro switch.
+
+![KA switch with bent pieces](./20261219_ka_switch_bent_metal.jpg)
+
+After that I went to check out a false red I saw at Disney crossing signal AA
+which came and went throughout the day. When I noticed it also caused a false
+red in AB and AC the answer was clear: something is wrong with block AB3. I
+found two busted bond wires and replaced them both, which should solve it.
+
+The disturbing part is the intermittent false red. The bond wires were fully
+severed and there's no conductivity in the associated rail joint. When the
+fault LED went dark I measured the voltage: still ~16V! It's not that the rail
+connection is intermittent, it is the detector board fault detection that is
+intermittent. This is bad juju and something to be aware of as a possibility
+for future diagnosis.
+
+---
+
 ## Thursday 2026/12/17
 
 * 6 hours today, 849 hours this track year.
