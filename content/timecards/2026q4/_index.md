@@ -5,11 +5,45 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Thursday 2026/12/17
+
+* 6 hours today, 849 hours this track year.
+
+Another half day of signals.
+
+#### 1:00PM - 7:00PM (6 hours)
+
+We spent the morning starting with rearranging rail equipment on Strawn tracks
+to make room for Streit trolley in Richardson 5. That was quite the shuffle.
+Then we checked Chessie against an LFP 36V battery candidate for upgrading its
+storage capacity. None of that counted as club work so time card didn't start
+until after lunch when Strawn and I spent the afternoon on signals. We checked
+both directions and HA/HB priority was the top of my list, but it worked fine
+today. Same as LH/LI who behaved properly. JSM1 failed the first few presses
+but after we opened up panel J and set up instrumentation ready to diagnose...
+it started working properly.
+
+Intermittent issues, ugh!
+
+What did misbehave today was KA which failed to show red/blinking red when the
+switch is set to the reversing track. RF isn't showing status of its
+corresponding switch correctly, either. Both are likely rail switch position
+sensing microswitch issues.
+
+But other than that things are looking good for operations in both directions!
+
+After Strawn left I started poking around inside the signals equipment storage
+room IS2, orienting myself to the resources available within. This is going to
+be a big project across multiple days due to the amount of materials stuffed in
+that room. And that isn't even the "main" room IS1.
+
+---
+
 ## Tuesday 2026/12/15
 
 * 5.5 hours today, 843 hours this track year.
 
-Half day of signals
+Half day of signals.
 
 #### 8:00AM - 1:30PM (5.5 hours)
 
