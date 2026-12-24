@@ -5,6 +5,41 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Sunday 2026/12/20
+
+* 8.5 hours today, 860 hours this track year.
+
+Disney Sunday operations crew.
+
+#### 7:30AM - 4:00PM (8.5 hours)
+
+Started the day with signals check, where we found a false red approaching
+the diamond (signal IH) traced to a loose bond wire. Not broken, and it's
+one of the newer wires, but one of the screws wasn't tightened all the way
+so one end of the wire is dangling. No idea how that happened but tightening
+the screw seemed to have fixed it.
+
+The next problem was only a few feet away: ESM3 could not switch from track 2
+back to mainline, and resulted in misleading signal EJ to boot. The behavior
+made me think it's a motor limit switch issue. I opened the cover and found
+nothing amiss, and at that point ESM3 worked again. No idea what changed, very
+frustrating.
+
+A few trains used Bagley siding out on the west end and while the entry switch
+LSM1 worked well the exit switch LSM2 did not. After several derailments
+(including a caboose I was on) trains stopped using the siding.
+
+ASM1 also caused a derailment after public runs concluded. The report was that
+the switch didn't throw all the way. Unfortunately, the visibility is not great
+due to the curvature so by the time we see the problem it's too late to stop.
+And again, I took it apart and found nothing amiss.
+
+I ran CN2002 through lunch break while Alexander went to eat, and SF163 for
+the final hour after McCabe had to leave. Beyond that it was a lot of running
+around checking things out.
+
+---
+
 ## Saturday 2026/12/19
 
 * 2.5 hours today, 851.5 hours this track year.
