@@ -17,6 +17,9 @@ to be dynamically updated without reflashing the entire microcontroller.
 [Armbian](https://armbian.com/)
 Create Ubuntu or Debian images for flashing on single board computers.
 
+[MCMPy](https://github.com/mcmpy/mcmpy)
+MeshCore nodes with either standard functionality or extend with MicroPython "apps".
+
 [NiceGUI](https://nicegui.io/)
 Python based system for developing a browser interface
 
