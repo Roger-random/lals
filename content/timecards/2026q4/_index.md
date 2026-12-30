@@ -32,14 +32,14 @@ trains exiting siding in the current direction, there's bad news for the
 upcoming direction: when switched to Bagley there's too big of a gap that will
 cause derailments rather than switching correctly.
 
-[LSM2 gap](./20261226_lsm2_gap.jpg)
+![LSM2 gap](./20261226_lsm2_gap.jpg)
 
 Fiddling with some double locked nuts on the switch arm allowed me to narrow
 the gap but not close it. It's good enough for Chessie but I'm not sure if it's
 good enough for everyone. I'd want Harper or someone to double check my work
 before declaring this fixed.
 
-[LSM2 gap narrowed](./20261227_lsm2_adjustment.jpg)
+![LSM2 gap narrowed](./20261227_lsm2_adjustment.jpg)
 
 Then while I was out there, probed voltages associated with LB9 which is
 showing a detector fault. ~15V at power board output, ~11V at detector board
@@ -59,7 +59,7 @@ car set #5, then took CN2002 pulling both #1 and #2 bench car sets. That
 leaves set #6 yet to be reversed but I'm out of locomotives I can run that need
 reversing. Well, I do have my little pathfinder, but it doesn't have the grunt.
 
-[Rail equipment staged for reversing](./20261227_staging_for_reversal.jpg)
+![Rail equipment staged for reversing](./20261227_staging_for_reversal.jpg)
 
 ---
 
@@ -88,7 +88,7 @@ out.
 * Top right is a green LED that illuminates when button is pressed, unless
 lockout is active in which case it will stay dark regardless of button state.
 
-[ESM2+ESM3 switch motor board status LEDs labeled](./20261226_esm2_3_status_leds.jpg)
+![ESM2+ESM3 switch motor board status LEDs labeled](./20261226_esm2_3_status_leds.jpg)
 
 Once the motor board woke up and started working, I went back to our old
 nemesis ESM3. Last Sunday morning it refused to throw towards main in the
