@@ -14,6 +14,11 @@ Sacramento, CA
 
 https://www.californiarailroad.museum/
 
+My favorite museum artifact isn't even inside the museum: Santa Fe 2925 is
+sitting outside awaiting an uncertain future.
+
+![Santa Fe 2925 at California Railroad Museum](./20260917_santa_fe_2925_california_state_railroad_museum.jpg)
+
 ## Colorado Railroad Museum
 Golden, CO
 
@@ -34,6 +39,24 @@ Home of one of two surviving K-27 locomotives. https://en.wikipedia.org/wiki/Rio
 Durango, CO
 
 https://durangotrain.com/
+
+## Glendale Model Railroad Society
+Glendale, CA
+
+https://gmrrc.org/
+
+Visited an Open House day shortly before this layout had to be torn down to
+remove asbestos liberally used in building the layout decades ago. An entirely
+new and different layout will take its place.
+
+![Glendale Model Railroad Layout before asbestos removal](./20260901_glendale_model_railroad_society_verdugo_valley_lines.jpg)
+
+## Golden Gate Live Steamers
+Berkeley, CA
+
+https://www.ggls.org/
+
+![Golden Gate Live Steamers steaming bay turntable](./20260920_golden_gate_live_steamers_turntable.jpg)
 
 ## Huckleberry Railroad
 Flint, MI
@@ -63,7 +86,7 @@ Albuquerque, NM
 
 https://2926.us/
 
-Stewards of Santa Fe 2629, restoration site is open to the public. https://en.wikipedia.org/wiki/Santa_Fe_2926
+Stewards of Santa Fe 2926, restoration site is open to the public. https://en.wikipedia.org/wiki/Santa_Fe_2926
 
 ## Niles Canyon Railway
 Fremont, CA
@@ -82,6 +105,8 @@ https://www.railtown1897.org/
 Home of Sierra No. 3 a.k.a. locomotive in Back to the Future: Part III https://en.wikipedia.org/wiki/Sierra_Railway_3
 
 Recurring event: Hostling Tour to see No. 3 steaming up https://www.railtown1897.org/events/hostling-tour
+
+![Sierra No. 3 steaming up](./20260918_railtown_1897_sierra_no_3_hostling_tour.jpg)
 
 ## San Bernardino Railroad Historical Society
 San Bernardino, CA
@@ -103,6 +128,8 @@ Recurring event: Behind the Scenes https://socalrailway.org/scrm-events/behind-t
 Chiloquin, OR
 
 https://trainmountain.org/
+
+![First solo trip out to Hope Circle selfie](./20260924_train_mountain_hope_circle_first_solo_trip_out_selfie.jpg)
 
 ## Western Pacific Railroad Museum
 Portola, CA
@@ -206,7 +233,9 @@ Sometimes the scenic rail service is operated by an old Shay steam locomotive.
 ## 臺南市體育公園 (Tainan Sports Park)
 臺南 (Tainan)
 
-DT251 (once mislabeled as DT259) C55 steam locomotive on static exhibit
+CT251 (once mislabeled as CT259) C55 steam locomotive on static exhibit
+
+![CT259 with RC](./CT259%20with%20RC.jpg)
 
 DT652 D51 steam locomotive on static exhibit
 
