@@ -5,6 +5,64 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Sunday 2026/12/27
+
+* 10.5 hours today, 879 hours this track year.
+
+Sunday run day then help turn around club owned equipment.
+
+#### 8:30AM - 7:00PM (10.5 hours)
+
+A cold morning made it hard to get out of bed but once I got to the club it
+was full speed ahead!
+
+First on the checklist was whether ESM2+ESM3 was working
+and the answer was no. I opened up panel E and was surprised to see none of the
+state LEDs were lit. Pushing test button illuminated the button detect LED but
+didn't change state. Tapping and pushing the board (bad solder joint test) had
+no effect. Probing voltage confirmed motor power polarity had not changed. I
+turned panel E off and back on and that allowed the board to power up in main
+state. After that it worked as expected. Looks like the board powered up in an
+undefined state. We need a way to ensure it powers up in a good state. Either
+that or rig up a power switch just for this board so we can keep power cycling
+it until it works.
+
+Second task was LSM2, main/Bagley trailing switch. Not only was it tight for
+trains exiting siding in the current direction, there's bad news for the
+upcoming direction: when switched to Bagley there's too big of a gap that will
+cause derailments rather than switching correctly.
+
+[LSM2 gap](./20261226_lsm2_gap.jpg)
+
+Fiddling with some double locked nuts on the switch arm allowed me to narrow
+the gap but not close it. It's good enough for Chessie but I'm not sure if it's
+good enough for everyone. I'd want Harper or someone to double check my work
+before declaring this fixed.
+
+[LSM2 gap narrowed](./20261227_lsm2_adjustment.jpg)
+
+Then while I was out there, probed voltages associated with LB9 which is
+showing a detector fault. ~15V at power board output, ~11V at detector board
+terminals, and ~2.9V at rail feed wire. Conclusion: underground wiring between
+panel L and block LB9 had degraded.
+
+Then it was time to put the tools away and start helping with Sunday public run
+operations. Once the initial startup was running, I went over and pulled out
+Sankey so our guests have at least one steam locomotive to look at. Then it was
+miscellaneous errands, including running SF163 so Blake can go to lunch.
+
+After public run concluded it was reversal time! SF163 reversed alongside its
+always-attached bench car set. Lincoln on SPSF and Cook on UP1989 reversed
+while pulling bench sets 3 and 4. Famolare reversed SPPA and Center cab work
+engine along with the track sucker. I took Chessie through while pulling bench
+car set #5, then took CN2002 pulling both #1 and #2 bench car sets. That
+leaves set #6 yet to be reversed but I'm out of locomotives I can run that need
+reversing. Well, I do have my little pathfinder, but it doesn't have the grunt.
+
+[Rail equipment staged for reversing](./20261227_staging_for_reversal.jpg)
+
+---
+
 ## Saturday 2026/12/26
 
 * 8.5 hours today, 868.5 hours this track year.
