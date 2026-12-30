@@ -5,6 +5,65 @@ title = '2026 Q4 Timecards'
 
 ---
 
+## Saturday 2026/12/26
+
+* 8.5 hours today, 868.5 hours this track year.
+
+Solo signals work day
+
+#### 8:00AM - 2:00PM (6 hours)
+
+Morning signal tour found the Nelson tunnel switches unresponsive. This has
+happened before but the board would wake up later. I opened up panel E to see
+if I can get more data. I can see a LED illuminate in sync with pressing the
+test button, but none of the other LEDs change. I probed voltage to verify none
+of the motor power terminals reversed their polarity, either. After this
+probing the board woke up, no idea why.
+
+After the board woke up I pushed buttons and watched status LEDs to understand
+what they mean:
+* Three on the left side are status LEDs. Top left green means track 1, center
+left white means main line, bottom left green means track 2.
+* Red in the center is safety lockout. Button presses are ignored when locked
+out.
+* Right of center is a blue power LED.
+* Top right is a green LED that illuminates when button is pressed, unless
+lockout is active in which case it will stay dark regardless of button state.
+
+[ESM2+ESM3 switch motor board status LEDs labeled](./20261226_esm2_3_status_leds.jpg)
+
+Once the motor board woke up and started working, I went back to our old
+nemesis ESM3. Last Sunday morning it refused to throw towards main in the
+morning but then it started working and kept working for the rest of the day.
+I opened the enclosure looking for a loose connection and the best candidate is
+one of the connectors on the main side limit switch. It was on and it wasn't
+wiggling loose but it took hardly any effort to pull it off the terminal blade.
+I tightened the connector a bit and used a dab of conductive grease when I put
+it back in. Let's see if that does the trick.
+
+Another issue last Sunday was ASM1 at Disney crossing causing a derailment. I
+inspected the switch after the locomotive was back on the track and didn't see
+anything wrong then. I looked again and didn't see anything wrong either. But
+I brushed some pine needles clear and squirted some lubricant. Maybe that will
+help.
+
+Last on the Sunday problem list is the Bagley trailing switch (LSM2) and darn
+that spring holds really tight on mainline! I can see how it would derail light
+weight cars exiting Bagley. Not too sure what I should do about this, I'll ask
+around.
+
+#### 3:30PM - 6:00PM (2.5 hours)
+
+Started installing bond wires on the newly installed switch for the siding. The
+switch isn't switching yet, but we need to ensure electrical signal integrity
+for the mainline traversing through that section of track.
+
+After bond wires were installed I headed out to the west end and saw a false
+red for Bagley siding. LB9 feed wire terminals read 11V, far too high. It's
+dark now so I'll look into this more later.
+
+---
+
 ## Sunday 2026/12/20
 
 * 8.5 hours today, 860 hours this track year.
