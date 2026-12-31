@@ -60,7 +60,7 @@ view of WDT205 truck for Series 500.
 
 ### Horn Compilation
 
-新幹線警笛集#ハローキティー新幹線 #500系 #jr西日本 #n700s #警笛 #新幹線警笛　#鉄道 #新幹線 #西明石駅 #こだま #通過 #警笛集
+_新幹線警笛集#ハローキティー新幹線 #500系 #jr西日本 #n700s #警笛 #新幹線警笛　#鉄道 #新幹線 #西明石駅 #こだま #通過 #警笛集_
 
 https://www.youtube.com/shorts/gJQTc09l3RA
 
@@ -70,7 +70,7 @@ component frequencies. This is a job for some audio analysis software TBD.
 
 ### Platform warning
 
-500 series Shinkansen
+_500 series Shinkansen_
 
 https://www.youtube.com/shorts/9GN8TuoYt4Q
 
@@ -86,7 +86,7 @@ as Hello Kitty.
 
 ### Musical chime
 
-【車内チャイム】ハローキティ新幹線《山陽新幹線500系》
+_【車内チャイム】ハローキティ新幹線《山陽新幹線500系》_
 
 https://www.youtube.com/watch?v=b8bQPERh25I
 
@@ -100,13 +100,13 @@ used for intermediate stops.
 
 ### Engineering development story
 
-500 Series Shinkansen Development Video "1997" (With Translation Notes)
+_500 Series Shinkansen Development Video "1997" (With Translation Notes)_
 
 https://www.youtube.com/watch?v=JjdIOLVyJLY
 
 ### Maintenance facility tour
 
-[Serious Edition] Fully Supported by JR West! An In-Depth Look at the Soon-to-Retire "500 Series"
+_[Serious Edition] Fully Supported by JR West! An In-Depth Look at the Soon-to-Retire "500 Series"_
 
 https://www.youtube.com/watch?v=frOq5Y-nBF8&t=2651s
 
@@ -117,7 +117,7 @@ to suspension components.
 
 ### Kyoto Railroad Museum B-roll
 
-[＜公式＞JR西日本] 京都鉄道博物館プロモーションムービー ～想像以上に「胸躍る」発見ができる場所～
+_＜公式＞JR西日本 京都鉄道博物館プロモーションムービー ～想像以上に「胸躍る」発見ができる場所～_
 
 https://www.youtube.com/watch?v=nhX9cwPHeAg
 
@@ -128,7 +128,7 @@ on display lacks bogies.
 
 ### Kyoto Railroad Museum visit
 
-あの頃の列車に会いに行く。京都鉄道博物館
+_あの頃の列車に会いに行く。京都鉄道博物館_
 
 https://www.youtube.com/watch?v=cSHTayYdWoo
 
@@ -137,7 +137,7 @@ language, English subtitles available.
 
 ### Kyoto Railroad Museum visit
 
-A Full Day in Kyoto Japan's Greatest Railway Museum with 54 Trains
+_A Full Day in Kyoto Japan's Greatest Railway Museum with 54 Trains_
 
 https://www.youtube.com/watch?v=BIe0Y0Z9q44
 
