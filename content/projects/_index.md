@@ -5,6 +5,8 @@ title = 'Projects'
 
 ## My Projects
 
+* Building a [500 Series Shinkansen](./shinkansen_500_hello_kitty/) for 7.5" gauge.
+
 * A small gravity-powered [sand dispenser](./sand_dispenser/) to put a thin
 layer of fine sand on track for a bit of extra train traction.
 
